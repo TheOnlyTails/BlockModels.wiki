@@ -62,7 +62,7 @@ In BlockModels, this is how you create the faces:
 allFaces { dir, faceBuilder -> // I prefer to use allFaces, since it doesn't rely on pre-existing faces
     faceBuilder { // under the hood, the invoke operator is called with a config block.
 	texture("#slab") // sets the texture for this face.
-        uvs(0f, 0f, 16f, 16f) // sets which parts of the texture to use for this face. format [x1, x2, y1, y2]
+    uvs(0f, 0f, 16f, 16f) // sets which parts of the texture to use for this face. format [x1, x2, y1, y2]
 	cullface(dir) // if there is a full block to the direction of the cullface, the face will not be rendered.
         rotation(FaceRotation.UPSIDE_DOWN) // this rotates the face by 0, 90, 180, or 270 degrees.
         tintindex(0) // allows you to add a tint to the texture.
